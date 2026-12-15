@@ -1,4 +1,6 @@
-﻿# Olist Brazilian E-Commerce: Customer Retention, Cohort & RFM Analytics
+# Olist Brazilian E-Commerce: Customer Retention, Cohort & RFM Analytics
+
+**Author:** Vansh | [GitHub (@vanshh-1)](https://github.com/vanshh-1)
 
 An end-to-end customer analytics project built on the **Olist Brazilian E-Commerce dataset** using **PostgreSQL**, **DBeaver**, **Python**, and **Power BI Desktop**. The pipeline transforms multi-table transactional records into a star-schema semantic model to diagnose repeat-purchase behavior, track 12-month customer and revenue retention, and segment customers for targeted lifecycle campaigns.
 
@@ -26,7 +28,7 @@ An end-to-end customer analytics project built on the **Olist Brazilian E-Commer
 ## Repository Structure
 
 ```text
-project 1/
+olist-ecommerce-analytics/
 ├── Data/                              # Raw Olist CSV source files (excluded via .gitignore)
 ├── Sql/
 │   ├── 01_create_schemas.sql          # Raw & analytics schema definitions
@@ -82,3 +84,6 @@ Single-direction `1:*` relationships linking `Date`, `dim_customer_rfm`, `fact_o
 1. Create a PostgreSQL database named `olist_analytics` and execute the 7 scripts in `Sql/` (`01` through `06`) sequentially in DBeaver.
 2. Open `Powerbi/Olist_Analytics.pbix` in Power BI Desktop, update the PostgreSQL data source credentials (Server: `localhost`, Database: `olist_analytics`), and click **Refresh**.
 3. Review [Docs/methodology.md](Docs/methodology.md) and [Docs/data_dictionary.md](Docs/data_dictionary.md) for exact SQL and DAX definitions.
+
+## Author
+**Vansh** — [GitHub (@vanshh-1)](https://github.com/vanshh-1)
