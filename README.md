@@ -1,7 +1,5 @@
 # Olist Brazilian E-Commerce: Customer Retention, Cohort & RFM Analytics
 
-**Author:** Vansh | [GitHub (@vanshh-1)](https://github.com/vanshh-1)
-
 An end-to-end customer analytics project built on the **Olist Brazilian E-Commerce dataset** using **PostgreSQL**, **DBeaver**, **Python**, and **Power BI Desktop**. The pipeline transforms multi-table transactional records into a star-schema semantic model to diagnose repeat-purchase behavior, track 12-month customer and revenue retention, and segment customers for targeted lifecycle campaigns.
 
 ---
